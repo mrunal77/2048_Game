@@ -1,0 +1,4 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <dimen name="fab_margin" tools:targetApi="31">16dp</dimen>
+    <dimen name="default_padding" tools:targetApi="31">16dp</dimen>
+</resources>
